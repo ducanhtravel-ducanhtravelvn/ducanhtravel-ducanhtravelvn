@@ -1,16 +1,18 @@
-## Hi there 👋
+# Đức Anh Travel
 
-<!--
-**ducanhtravel-ducanhtravelvn/ducanhtravel-ducanhtravelvn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Đức Anh Travel tổ chức tour và cung cấp dịch vụ thuê xe.
 
-Here are some ideas to get you started:
+- **Địa chỉ:** Số 63 Ngô Thì Nhậm, Hà Đông, Hà Nội
+- **Giấy phép:** HNK001120026
+- **Hotline:** 0865407863
+- **Email:** hello@ducanhtravel.vn
+- **Website:** https://ducanhtravel.vn
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Liên kết
+
+- [Substack](https://ducanhtravel.substack.com)
+- [Medium](https://medium.com/@ducanhtravelvn)
+- [Blogger](https://ducanhtravelvn.blogspot.com/)
+- [Crunchbase](https://www.crunchbase.com/organization/đức-anh-travel)
+- [Indie Hackers](https://www.indiehackers.com/ducanhtravel)
+- [Product Hunt](https://www.producthunt.com/@ducanhtravel)
