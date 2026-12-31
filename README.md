@@ -10,7 +10,6 @@
 
 ## Liên kết
 
-- [Substack](https://ducanhtravel.substack.com)
 - [Medium](https://medium.com/@ducanhtravelvn)
 - [Blogger](https://ducanhtravelvn.blogspot.com/)
 - [Crunchbase](https://www.crunchbase.com/organization/đức-anh-travel)
